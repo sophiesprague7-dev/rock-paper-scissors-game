@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f2ebeb;
+  color: #5193b1;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #5398d4;
+  margin-top: 20px;
+  font-size: 36px;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+  gap: 20px;
+}
+
+.button-container {
+  display: flex;
+  cursor: pointer;
+  color: white;
+  gap: 30px;
+  justify-content: center;
+  flex-direction: row;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  border: 2px solid #180c0c;
+  border-radius: 5px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background-color 0.2s;
+  background-color: #4ba1d2;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+button:hover {
+  background-color: #3a8bbf;
+  transform: scale(1.1);
+}
+
+.result {
+  font-size: 30px;
+  margin-top: 20px;
+  color: #180c0c;
+  font-weight: bold;
+}
+
+h2 {
+  color: #0c66b4;
+  margin-top: 40px;
+  font-size: 28px;
+}
+.score-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 20px;
+}
+.score {
+  font-size: 24px;
+  color: #180c0c;
+}
+
+.reset-container {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+}
+
+.reset-button {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: 2px solid #180c0c;
+  border-radius: 5px;
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background-color 0.2s;
+  background-color: #d9534f;
+}
